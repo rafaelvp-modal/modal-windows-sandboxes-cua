@@ -234,3 +234,4 @@ frontend/dist/
 .claude/worktrees/
 .claude/settings.local.json
 docs/PLAN.md
+AGENTS.md
